@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #07130d; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #eafff2;
+  background: radial-gradient(1200px 600px at 50% -10%, #17452c 0%, #07130d 62%);
+}
+#stage { width: min(1280px, 100vw); }
+#pitch {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08);
+  background: #1d7a3a; cursor: crosshair;
+}
+#hint {
+  padding: 9px 4px 2px; text-align: center; font-size: 14px; letter-spacing: .02em;
+  color: rgba(234,255,242,.82);
+}
+@media (max-height: 760px) { #hint { display: none; } }
+</style>
